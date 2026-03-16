@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Calm Hub | Yoga Centre</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+color:#2f3e34;
+background-image:url("https://images.unsplash.com/photo-1506126613408-eca07ce68773");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+/* NAVBAR */
+
+nav{
+background:rgba(60,110,80,0.9);
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#d6f0dc;
+}
+
+nav button{
+margin-left:20px;
+padding:6px 12px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* HERO */
+
+header{
+text-align:center;
+padding:100px 20px;
+color:white;
+background:rgba(0,0,0,0.35);
+}
+
+header h1{
+font-size:48px;
+}
+
+/* SECTIONS */
+
+section{
+padding:40px;
+margin:30px;
+background:rgba(255,255,255,0.9);
+border-radius:12px;
+}
+
+h2{
+color:#4f7d5d;
+}
+
+/* FEATURES */
+
+.features{
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+justify-content:center;
+text-align:center;
+}
+
+.feature-box{
+width:220px;
+background:#eef7f0;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.feature-box:hover{
+transform:scale(1.05);
+background:#d8f0df;
+}
+
+.feature-box img{
+width:60px;
+margin-bottom:10px;
+}
+
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table,th,td{
+border:1px solid #cfded2;
+}
+
+th{
+background:#dfeee4;
+}
+
+th,td{
+padding:12px;
+text-align:center;
+}
+
+/* GALLERY */
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.gallery img{
+width:300px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* FORM */
+
+form{
+max-width:500px;
+}
+
+input,textarea,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+background:#6f9e79;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+border-radius:6px;
+}
+
+button:hover{
+background:#4f7d5d;
+}
+
+/* FEEDBACK */
+
+.feedback-container{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+.feedback-card{
+width:250px;
+background:#eef7f0;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+background:rgba(60,110,80,0.9);
+color:white;
+padding:20px;
+}
+
+/* DARK MODE */
+
+.dark-mode{
+background-color:#1e1e1e;
+color:white;
+}
+
+.dark-mode section{
+background:#2b2b2b;
+color:white;
+}
+
+.dark-mode nav{
+background:#1f3d2b;
+}
+
+.dark-mode footer{
+background:#1f3d2b;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#features">Features</a>
+<a href="#instructors">Instructors</a>
+<a href="#benefits">Benefits</a>
+<a href="#schedule">Classes</a>
+<a href="#workshop">Workshops</a>
+<a href="#drinks">Healthy Drinks</a>
+<a href="#gallery">Gallery</a>
+<a href="#feedback">Feedback</a>
+<a href="#contact">Contact</a>
+
+<button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+</nav>
+
+<header>
+<h1>The Calm Hub</h1>
+<p>A peaceful yoga retreat surrounded by nature. Relax your body, calm your mind, and find balance.</p>
+</header>
+
+<section id="about">
+<h2>About Our Yoga Centre</h2>
+<p>
+The Calm Hub is a wellness-focused yoga centre located in a peaceful garden environment.
+Our mission is to help people live healthier and happier lives through yoga, meditation,
+and mindful living.
+</p>
+</section>
+
+<section id="features">
+
+<h2>Our Special Features</h2>
+
+<div class="features">
+
+<div class="feature-box">
+<img src="https://cdn-icons-png.flaticon.com/512/1087/1087840.png">
+<h3>Meditation</h3>
+<p>Guided meditation sessions for mental peace.</p>
+</div>
+
+<div class="feature-box">
+<img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png">
+<h3>Yoga Training</h3>
+<p>Professional yoga classes for beginners and experts.</p>
+</div>
+
+<div class="feature-box">
+<img src="https://cdn-icons-png.flaticon.com/512/3048/3048398.png">
+<h3>Healthy Lifestyle</h3>
+<p>Nutrition guidance and healthy living tips.</p>
+</div>
+
+<div class="feature-box">
+<img src="https://cdn-icons-png.flaticon.com/512/2271/2271068.png">
+<h3>Relaxing Environment</h3>
+<p>Peaceful garden environment surrounded by trees.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="instructors">
+<h2>Meet Our Instructors</h2>
+<ul>
+<li><b>Anjali Sharma</b> – Certified Yoga Trainer with 10 years experience</li>
+<li><b>Ravi Kumar</b> – Meditation & Breathing Expert</li>
+<li><b>Meera Patel</b> – Power Yoga Instructor</li>
+</ul>
+</section>
+
+<section id="benefits">
+<h2>Health Benefits of Yoga</h2>
+<ul>
+<li>Improves flexibility and body posture</li>
+<li>Reduces stress and anxiety</li>
+<li>Improves breathing and lung health</li>
+<li>Strengthens muscles and body balance</li>
+<li>Boosts energy and immunity</li>
+<li>Improves sleep quality</li>
+</ul>
+</section>
+
+<section id="schedule">
+
+<h2>Yoga Class Schedule & Prices</h2>
+
+<table>
+
+<tr>
+<th>Timing</th>
+<th>Class</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td>6:00 AM – 7:00 AM</td>
+<td>Morning Energy Yoga</td>
+<td>₹1500</td>
+</tr>
+
+<tr>
+<td>8:00 AM – 9:00 AM</td>
+<td>Beginner Yoga</td>
+<td>₹1200</td>
+</tr>
+
+<tr>
+<td>5:00 PM – 6:00 PM</td>
+<td>Stress Relief Yoga</td>
+<td>₹1400</td>
+</tr>
+
+<tr>
+<td>7:00 PM – 8:00 PM</td>
+<td>Meditation</td>
+<td>₹1300</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="workshop">
+
+<h2>Yoga Workshops</h2>
+
+<ul>
+<li>Beginner Yoga Workshop</li>
+<li>Meditation Retreat</li>
+<li>Stress Relief Program</li>
+<li>Flexibility Training</li>
+</ul>
+
+</section>
+
+<section id="drinks">
+
+<h2>Healthy Drinks Stall</h2>
+
+<table>
+
+<tr>
+<th>Drink</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td>Green Detox Juice</td>
+<td>₹80</td>
+</tr>
+
+<tr>
+<td>Coconut Water</td>
+<td>₹50</td>
+</tr>
+
+<tr>
+<td>Protein Smoothie</td>
+<td>₹120</td>
+</tr>
+
+<tr>
+<td>Herbal Tea</td>
+<td>₹40</td>
+</tr>
+
+<tr>
+<td>Fruit Energy Shake</td>
+<td>₹100</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="gallery">
+
+<h2>Yoga Centre Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b">
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a">
+<img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773">
+
+</div>
+
+</section>
+
+<section id="feedback">
+
+<h2>Customer Feedback</h2>
+
+<div class="feedback-container">
+
+<div class="feedback-card">
+<h3>Priya Reddy</h3>
+<p>"The Calm Hub is the best yoga centre I have joined. The trainers are very supportive and the environment is peaceful."</p>
+<p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
+</div>
+
+<div class="feedback-card">
+<h3>Rahul Sharma</h3>
+<p>"I feel more energetic and relaxed after attending the yoga sessions."</p>
+<p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
+</div>
+
+<div class="feedback-card">
+<h3>Sneha Patel</h3>
+<p>"Amazing instructors and a beautiful natural environment."</p>
+<p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<p>
+📍 The Calm Hub Yoga Centre  
+📞 +91 98765 43210  
+📧 calmhubyoga@gmail.com  
+</p>
+
+<h3>Register / Feedback Form</h3>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<select>
+<option>Select Class</option>
+<option>Morning Yoga</option>
+<option>Beginner Yoga</option>
+<option>Stress Relief Yoga</option>
+<option>Meditation</option>
+</select>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 The Calm Hub Yoga Centre | Relax • Breathe • Balance</p>
+</footer>
+
+<script>
+
+function toggleDarkMode(){
+document.body.classList.toggle("dark-mode");
+}
+
+</script>
+
+</body>
+</html>
